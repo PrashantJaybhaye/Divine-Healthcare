@@ -137,9 +137,15 @@
 
       // Chile page
       'chile.hero.h1': 'Presencia en Chile',
+      'chile.hero.p': 'Sede central y centro de distribución estratégico para América Latina',
       'chile.hq.h2': 'Sede',
+      'chile.hq.badge': 'Sede Central',
+      'chile.hq.p1': 'Chile es el corazón de nuestras operaciones, donde coordinamos la logística y distribución para toda la región. Nuestra sede cuenta con infraestructura moderna y equipos dedicados a la excelencia.',
+      'chile.hq.p2': 'Desde aquí, gestionamos alianzas estratégicas con las principales instituciones de salud del país, garantizando un servicio eficiente y de alta calidad.',
       'chile.map.h2': 'Nuestra ubicación',
+      'chile.map.subtitle': 'UBICACIÓN',
       'chile.partners.h2': 'Nuestros socios',
+      'chile.partners.subtitle': 'CONFIANZA',
 
       // Import page (top section)
       'import.social.follow': 'Síguenos:',
@@ -476,9 +482,15 @@
 
       // Chile page
       'chile.hero.h1': 'Chile Presence',
+      'chile.hero.p': 'Headquarters and strategic distribution center for Latin America',
       'chile.hq.h2': 'Headquarters',
+      'chile.hq.badge': 'Headquarters',
+      'chile.hq.p1': 'Chile is the heart of our operations, where we coordinate logistics and distribution for the entire region. Our headquarters features modern infrastructure and equipment dedicated to excellence.',
+      'chile.hq.p2': 'From here, we manage strategic alliances with the countrys main health institutions, ensuring efficient and high-quality service.',
       'chile.map.h2': 'Our location',
+      'chile.map.subtitle': 'LOCATION',
       'chile.partners.h2': 'Our partners',
+      'chile.partners.subtitle': 'TRUST',
 
       // Import page (top section)
       'import.social.follow': 'Follow Us:',

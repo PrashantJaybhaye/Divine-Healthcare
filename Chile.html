@@ -80,64 +80,90 @@
         <!-- Hero Banner -->
         <section class="chile-hero">
             <div class="hero-overlay">
-                <h1><span class="highlight-red">Chile</span> <span data-i18n="chile.hero.h1">Presencia</span></h1>
+                <div class="hero-content fade-in-up">
+                    <h1><span class="highlight-red">Chile</span> <span data-i18n="chile.hero.h1">Presencia</span></h1>
+                    <div class="hero-divider"></div>
+                    <p data-i18n="chile.hero.p">Sede central y centro de distribución estratégico para América Latina
+                    </p>
+                </div>
             </div>
         </section>
 
-        <!-- Headquarters Section -->
-        <section class="headquarters-section">
-            <div class="section-container">
-                <div class="headquarters-content">
-                    <h2 data-i18n="chile.hq.h2">Sede</h2>
-                    <h3 data-i18n="contact.locations.country">Chile</h3>
-                    <img src="./assets/chileflag.jpeg" alt="Chile Flag" class="flag-image">
+        <!-- Chile Content Section -->
+        <section class="chile-content-section">
+            <div class="container">
+                <div class="content-wrapper">
+                    <div class="text-content fade-in-left">
+                        <div class="section-badge" data-i18n="chile.hq.badge">Sede Central</div>
+                        <h2 data-i18n="chile.hq.h2">Operaciones en Chile</h2>
+
+                    </div>
+                    <div class="image-content fade-in-right">
+                        <div class="image-frame">
+                            <img src="./assets/chileflag.jpeg" alt="Chile Flag" class="featured-image">
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
 
         <!-- Map and Partners Section -->
-        <div class="map-container">
-            <h2 data-i18n="chile.map.h2">Nuestra ubicación</h2>
-            <iframe
-                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d13293408.594429525!2d-75!3d-30!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1716160000000!5m2!1sen!2sus"
-                width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-        </div>
+        <section class="map-partners-section">
+            <div class="container">
+                <!-- Map -->
+                <div class="section-header fade-in-up">
+                    <span class="subtitle" data-i18n="chile.map.subtitle">UBICACIÓN</span>
+                    <h2 data-i18n="chile.map.h2">Nuestra ubicación</h2>
+                </div>
+                <div class="map-container fade-in-up">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d13293408.594429525!2d-75!3d-30!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1716160000000!5m2!1sen!2sus"
+                        allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
 
-        <div class="partners-container">
-            <h2 data-i18n="chile.partners.h2">Nuestros socios</h2>
-            <div class="partners-marquee">
-                <div class="partners-track">
-                    <div class="partner-item"><img src="./assets/cenabast-1.jpg" alt="Cenabast"></div>
-                    <div class="partner-item"><img src="./assets/Hosital.jpg" alt="Hospital"></div>
-                    <div class="partner-item"><img src="./assets/red de.jpg" alt="Red de Salud"></div>
-                    <div class="partner-item"><img src="./assets/HOSPITALES-DE-CHILE.jpg" alt="Hospitales de Chile">
+                <!-- Partners -->
+                <div class="section-header fade-in-up" style="margin-top: 100px;">
+                    <span class="subtitle" data-i18n="chile.partners.subtitle">CONFIANZA</span>
+                    <h2 data-i18n="chile.partners.h2">Nuestros socios</h2>
+                </div>
+                <!-- Removed inner h2 from partners container as we use section-header now -->
+                <div class="partners-container fade-in-up">
+                    <div class="partners-marquee">
+                        <div class="partners-track">
+                            <div class="partner-item"><img src="./assets/cenabast-1.jpg" alt="Cenabast"></div>
+                            <div class="partner-item"><img src="./assets/Hosital.jpg" alt="Hospital"></div>
+                            <div class="partner-item"><img src="./assets/red de.jpg" alt="Red de Salud"></div>
+                            <div class="partner-item"><img src="./assets/HOSPITALES-DE-CHILE.jpg"
+                                    alt="Hospitales de Chile">
+                            </div>
+                            <div class="partner-item"><img src="./assets/Clinica.jpg" alt="Clínica"></div>
+                            <div class="partner-item"><img src="./assets/Ahumada.jpg" alt="Ahumada"></div>
+                            <div class="partner-item"><img src="./assets/salcobrand.jpg" alt="Salcobrand"></div>
+                            <div class="partner-item"><img src="./assets/ECO.jpg" alt="ECO"></div>
+                            <div class="partner-item"><img src="./assets/Clinica-universidad.jpg"
+                                    alt="Clínica Universidad">
+                            </div>
+                            <div class="partner-item"><img src="./assets/cruzverde.png" alt="cruzverde"></div>
+                            <!-- Duplicate for seamless looping -->
+                            <div class="partner-item"><img src="./assets/cenabast-1.jpg" alt="Cenabast"></div>
+                            <div class="partner-item"><img src="./assets/Hosital.jpg" alt="Hospital"></div>
+                            <div class="partner-item"><img src="./assets/red de.jpg" alt="Red de Salud"></div>
+                            <div class="partner-item"><img src="./assets/HOSPITALES-DE-CHILE.jpg"
+                                    alt="Hospitales de Chile">
+                            </div>
+                            <div class="partner-item"><img src="./assets/Clinica.jpg" alt="Clínica"></div>
+                            <div class="partner-item"><img src="./assets/Ahumada.jpg" alt="Ahumada"></div>
+                            <div class="partner-item"><img src="./assets/salcobrand.jpg" alt="Salcobrand"></div>
+                            <div class="partner-item"><img src="./assets/ECO.jpg" alt="ECO"></div>
+                            <div class="partner-item"><img src="./assets/Clinica-universidad.jpg"
+                                    alt="Clínica Universidad">
+                            </div>
+                            <div class="partner-item"><img src="./assets/cruzverde.png" alt="cruzverde"></div>
+                        </div>
                     </div>
-                    <div class="partner-item"><img src="./assets/Clinica.jpg" alt="Clínica"></div>
-                    <div class="partner-item"><img src="./assets/Ahumada.jpg" alt="Ahumada"></div>
-                    <div class="partner-item"><img src="./assets/salcobrand.jpg" alt="Salcobrand"></div>
-                    <div class="partner-item"><img src="./assets/ECO.jpg" alt="ECO"></div>
-                    <div class="partner-item"><img src="./assets/Clinica-universidad.jpg" alt="Clínica Universidad">
-                    </div>
-                    <div class="partner-item"><img src="./assets/cruzverde.png" alt="cruzverde"></div>
-                    <!-- Duplicate for seamless looping -->
-                    <div class="partner-item"><img src="./assets/cenabast-1.jpg" alt="Cenabast"></div>
-                    <div class="partner-item"><img src="./assets/Hosital.jpg" alt="Hospital"></div>
-                    <div class="partner-item"><img src="./assets/red de.jpg" alt="Red de Salud"></div>
-                    <div class="partner-item"><img src="./assets/HOSPITALES-DE-CHILE.jpg" alt="Hospitales de Chile">
-                    </div>
-                    <div class="partner-item"><img src="./assets/Clinica.jpg" alt="Clínica"></div>
-                    <div class="partner-item"><img src="./assets/Ahumada.jpg" alt="Ahumada"></div>
-                    <div class="partner-item"><img src="./assets/salcobrand.jpg" alt="Salcobrand"></div>
-                    <div class="partner-item"><img src="./assets/ECO.jpg" alt="ECO"></div>
-                    <div class="partner-item"><img src="./assets/Clinica-universidad.jpg" alt="Clínica Universidad">
-                    </div>
-                    <div class="partner-item"><img src="./assets/cruzverde.png" alt="cruzverde"></div>
                 </div>
             </div>
-        </div>
-        </div>
         </section>
     </main>
 

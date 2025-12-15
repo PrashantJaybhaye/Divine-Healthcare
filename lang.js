@@ -176,8 +176,8 @@
 
       // Import page - additional sections (ES)
       // Quote stripes
-      'quote.content.title2': 'A quién servimos',
-      'quote.content.button.2': 'Inicio > a quién servimos',
+      'quote.content.title2': 'A quiénes atendemos',
+      'quote.content.button.2': 'Inicio > a quiénes atendemos',
       'quote.content.title3': 'Proceso de Importación',
       'quote.content.button.3': 'Inicio > Proceso de Importación',
       'quote.content.title4': 'Preguntas frecuentes',
@@ -510,8 +510,8 @@
 
       // Import page - additional sections (EN)
       // Quote stripes
-      'quote.content.title2': 'Who we serve',
-      'quote.content.button.2': 'Home > who we serve',
+      'quote.content.title2': 'Who do we serve',
+      'quote.content.button.2': 'Home > who do we serve',
       'quote.content.title3': 'Importation Process',
       'quote.content.button.3': 'Home > Importation Process',
       'quote.content.title4': 'Frequently Asked Questions',

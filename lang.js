@@ -166,7 +166,7 @@
       'import.cat.hosp.p': '¿Buscas un tratamiento para un paciente de tu institución que no está disponible en Chile?',
       'quote.content.title1': 'Quienes somos',
       'quote.content.button.1': 'Inicio > quienes somos',
-      'feature.section.who1': 'Divine es una empresa con sede en Chile que se centra en ayudar a los pacientes a acceder a tratamientos inaccesibles o de costo prohibitivo a nivel local. Con más de 25 años de experiencia, nuestra misión es conectar a las personas con las soluciones médicas globales más efectivas.',
+      'feature.section.who1': 'Divine es una empresa con sede en Chile que se enfoca en ayudar a los pacientes a acceder a tratamientos con un bajo costo. Con más de 25 años de experiencia, nuestra misión es conectar a las personas con las soluciones médicas globales más efectivas.',
 
       // Header info (ES)
       'header.address.line1': 'Av. Pedro de Valdivia 273, Oficina 1304-1305',
@@ -184,7 +184,7 @@
       'quote.content.button.4': 'Inicio > Preguntas frecuentes',
 
       // Who we are - cards
-      'who.cards.receive': 'Recibe tu producto en un plazo de 15 a 21 días laborables.',
+      'who.cards.receive': 'Recibe tu producto en un plazo de 15 a 21 días hábiles.',
       'who.cards.comply': 'Cumple con la normativa establecida por el Instituto de Salud Pública de Chile.',
       'who.cards.suppliers': 'Proveedores internacionales autorizados y aprobados por las autoridades sanitarias de sus respectivos países.',
       'who.cards.specialty': 'Importamos medicamentos para enfermedades raras o especializadas (hasta 6 meses de tratamiento).',
@@ -500,7 +500,7 @@
       'import.cat.hosp.p': 'Looking for a treatment for a patient in your institution that is unavailable in Chile?',
       'quote.content.title1': 'Who we are',
       'quote.content.button.1': 'Home > who we are',
-      'feature.section.who1': 'Divine is a company based in Chile that focuses on helping patients access treatments that are inaccessible or prohibitively expensive locally. With over 25 years of experience, our mission is to connect people with the most effective global medical solutions.',
+      'feature.section.who1': 'Divine is a company based in Chile that focuses on helping patients access treatments at a low cost. With more than 25 years of experience, our mission is to connect people with the most effective global medical solutions.',
 
       // Header info (EN)
       'header.address.line1': 'Av. Pedro de Valdivia 273, Office 1304-1305',
@@ -518,7 +518,7 @@
       'quote.content.button.4': 'Home > Frequently Asked Questions',
 
       // Who we are - cards
-      'who.cards.receive': 'Receive your product within 15 to 21 business days.',
+      'who.cards.receive': 'Receive your product within a period of 15 to 21 business days.',
       'who.cards.comply': 'Complies with the regulations set by the Public Health Institute of Chile.',
       'who.cards.suppliers': 'Authorized international suppliers approved by the health authorities of their respective countries.',
       'who.cards.specialty': 'We import medicines for rare or specialized diseases (up to 6 months of treatment).',

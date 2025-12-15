@@ -169,7 +169,7 @@
       'feature.section.who1': 'Divine es una empresa con sede en Chile que se centra en ayudar a los pacientes a acceder a tratamientos inaccesibles o de costo prohibitivo a nivel local. Con más de 25 años de experiencia, nuestra misión es conectar a las personas con las soluciones médicas globales más efectivas.',
 
       // Header info (ES)
-      'header.address.line1': 'Av. Pedro de Valdivia 273, Oficina 1310',
+      'header.address.line1': 'Av. Pedro de Valdivia 273, Oficina 1304-1305',
       'header.address.line2': 'Providencia, Santiago',
       'header.hours.line1': 'De lunes a viernes de 9.30 a 17.30 horas',
       'header.hours.line2': 'Cerrado sábados y domingos.',
@@ -323,7 +323,7 @@
       'chatbot.q.specialization': '¿En qué estás especializado?',
       'chatbot.q.contact': '¿Cuál es su número de contacto y correo electrónico de soporte?',
       'chatbot.a.hours': 'Estamos disponibles de lunes a viernes de 9.30 a. m. a 5.30 p. m., puede contactarnos en cualquier momento a través de nuestro correo electrónico de soporte a contacto@divine.cl.',
-      'chatbot.a.locations': 'Hemos establecido ubicaciones en India, Chile con planes para una mayor expansión global. Av. Pedro de Valdivia 273, Oficina 1310, Providencia, Santiago.',
+      'chatbot.a.locations': 'Hemos establecido ubicaciones en India, Chile con planes para una mayor expansión global. Av. Pedro de Valdivia 273, Oficina 1304-1305, Providencia, Santiago.',
       'chatbot.a.services': 'Somos una empresa farmacéutica ubicada en Santiago y bodega cercana al Aeropuerto Internacional de Chile, con un equipo de profesionales con amplia experiencia en la industria. Hoy cubrimos las líneas de productos para Bio Similares, Medicamento Huérfano, Sistema Nervioso Central, Oncología, Cardiología, Antiinfecciosos y Medicina Gástrica.',
       'chatbot.a.specialization': 'Nuestros productos terminados son fabricados por instalaciones de fabricación aprobadas por WHO GMP, EU GMP, USFDA y PIC; estas instalaciones son una de las instalaciones farmacéuticas más grandes de la India en su segmento particular. Los productos fabricados y suministrados para Chile son los mismos productos de alta calidad que se suministran en 170 países y más, esto asegura calidad y experiencia en el suministro continuo de medicamentos de alto estándar.',
       'chatbot.a.contact': 'Puedes comunicarte con nosotros en:\nTeléfono: +56 9 3399 0606\nEmail de soporte: contacto@divine.cl',
@@ -503,7 +503,7 @@
       'feature.section.who1': 'Divine is a company based in Chile that focuses on helping patients access treatments that are inaccessible or prohibitively expensive locally. With over 25 years of experience, our mission is to connect people with the most effective global medical solutions.',
 
       // Header info (EN)
-      'header.address.line1': 'Av. Pedro de Valdivia 273, Office 1310',
+      'header.address.line1': 'Av. Pedro de Valdivia 273, Office 1304-1305',
       'header.address.line2': 'Providencia, Santiago',
       'header.hours.line1': 'Monday to Friday from 9:30 to 17:30',
       'header.hours.line2': 'Closed on Saturdays and Sundays.',
@@ -657,7 +657,7 @@
       'chatbot.q.specialization': 'What do you specialize in?',
       'chatbot.q.contact': 'What is your contact number and support email?',
       'chatbot.a.hours': 'We are available Monday to Friday from 9:30 a.m. to 5:30 p.m. You can contact us anytime via our support email at contacto@divine.cl.',
-      'chatbot.a.locations': 'We have established locations in India and Chile with plans for further global expansion. Av. Pedro de Valdivia 273, Office 1310, Providencia, Santiago.',
+      'chatbot.a.locations': 'We have established locations in India and Chile with plans for further global expansion. Av. Pedro de Valdivia 273, Office 1304-1305, Providencia, Santiago.',
       'chatbot.a.services': 'We are a pharmaceutical company in Santiago with a warehouse near Chile International Airport, and a team with broad industry experience. We currently cover product lines for Biosimilars, Orphan Drugs, CNS, Oncology, Cardiology, Anti-infectives and Gastric medicines.',
       'chatbot.a.specialization': 'Our finished products are manufactured by facilities approved by WHO GMP, EU GMP, USFDA and PICs; these are among the largest pharmaceutical facilities in India in their segment. Products supplied for Chile are the same high quality supplied to 170+ countries, ensuring quality and expertise in continuous supply.',
       'chatbot.a.contact': 'You can reach us at:\nPhone: +56 9 3399 0606\nSupport Email: contacto@divine.cl',

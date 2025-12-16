@@ -55,6 +55,9 @@
       'form.reset': 'Reiniciar',
       'form.success': '¡Gracias! Su mensaje ha sido enviado exitosamente.',
       'form.error.generic': 'pudo enviar el formulario. Inténtalo de nuevo.',
+      'form.error.name': 'Por favor ingrese su nombre.',
+      'form.error.email': 'Por favor ingrese un correo válido.',
+      'form.error.message': 'Por favor ingrese su mensaje.',
       'form.autoresponse': '¡Gracias por contactarnos! Nos comunicaremos con usted pronto.',
 
       // About page
@@ -64,7 +67,7 @@
       'about.team.p1': 'Divine y su grupo cuentan con más de 40 empleados, de los cuales 18 se dedican al área comercial y al equipo de ventas. Tenemos cobertura total en Chile, concentrándonos en las tres regiones que abarcan el 75% del mercado.',
       'about.team.p2': 'La estructura está diseñada para funcionar en equipo y ofrecer a nuestros clientes los mejores servicios. Contamos con un equipo completo de regulación y farmacovigilancia, licitaciones hospitalarias de ventas y marketing, y un departamento financiero.',
       'about.team.p3': 'Disponemos de un sistema interno de despacho y entrega con más de 7.000 posiciones para pallets.',
-      'about.story.h2': 'Acerca de Divine Healthcare',
+      'about.story.h2': 'Nuestra Historia',
       'about.story.p': 'Impulsados por la innovación, guiados por el cuidado',
       'about.journey.h2': 'Nuestro viaje',
       'about.journey.p1': 'Fundada en Santiago de Chile, Divine Healthcare nació con la visión de brindar acceso a medicamentos de primera calidad a los pacientes chilenos a un precio accesible. Además, brindamos una plataforma al fabricante para que suministre sus productos de alta calidad al mercado chileno.',
@@ -75,6 +78,7 @@
       'about.mv.vision.p': 'Ser un líder mundial en excelencia farmacéutica para 2030, reconocido por nuestras prácticas sostenibles, avances terapéuticos y compromiso con la equidad en la salud global.',
       'about.certs.h2': 'Acreditaciones y Certificaciones de nuestro Fabricante',
       'about.certs.p': 'Cumpliendo con los más altos estándares de calidad global',
+      'about.why.badge': 'Por qué elegirnos',
       'about.why.h2': '¿Por qué elegir Divine Healthcare?',
       'about.why.p1': 'Los productos terminados de Divine Healthcare se fabrican en plantas de fabricación aprobadas por la OMS, la UE, la FDA y el PIC. Estas instalaciones se encuentran entre las más grandes de la India en su segmento farmacéutico. Los productos fabricados y suministrados para Chile son de la misma alta calidad que se suministran en 170 países y más, lo que garantiza la calidad y la experiencia en el suministro continuo de medicamentos de alta calidad.',
       'about.why.p2': 'Divine Healthcare SpA basa sus operaciones y su crecimiento futuro en el estricto cumplimiento de las normativas sanitarias locales e internacionales, buscando estar a la vanguardia en requisitos como la bioequivalencia y la equivalencia terapéutica. Representamos Innovación, Calidad y Servicio.',
@@ -400,6 +404,9 @@
       'form.reset': 'Reset',
       'form.success': 'Thank you! Your message has been sent successfully.',
       'form.error.generic': 'Could not send the form. Please try again.',
+      'form.error.name': 'Please enter your name.',
+      'form.error.email': 'Please enter a valid email.',
+      'form.error.message': 'Please enter your message.',
       'form.autoresponse': 'Thanks for contacting us! We will reach out soon.',
 
       // About page
@@ -409,7 +416,7 @@
       'about.team.p1': 'Divine and its group have over 40 employees, of which 18 are dedicated to commercial and sales teams. We have full coverage in Chile, focusing on the three regions that cover 75% of the market.',
       'about.team.p2': 'Our structure is designed to work as a team and offer our clients the best services. We have a complete team for regulatory affairs and pharmacovigilance, hospital tenders, sales and marketing, and a finance department.',
       'about.team.p3': 'We have an internal dispatch and delivery system with more than 7,000 pallet positions.',
-      'about.story.h2': 'About Divine Healthcare',
+      'about.story.h2': 'Our Story',
       'about.story.p': 'Driven by innovation, guided by care',
       'about.journey.h2': 'Our journey',
       'about.journey.p1': 'Founded in Santiago, Chile, Divine Healthcare was born with the vision of providing access to top-quality medicines to Chilean patients at an affordable price. We also provide a platform for manufacturers to supply their high-quality products to the Chilean market.',
@@ -420,6 +427,7 @@
       'about.mv.vision.p': 'Be a global leader in pharmaceutical excellence by 2030, recognized for sustainable practices, therapeutic advances, and commitment to global health equity.',
       'about.certs.h2': 'Accreditations and Certifications of our Manufacturer',
       'about.certs.p': 'Meeting the highest global quality standards',
+      'about.why.badge': 'Why Us',
       'about.why.h2': 'Why choose Divine Healthcare?',
       'about.why.p1': 'Divine Healthcare’s finished products are manufactured in WHO, EU, USFDA and PICs approved facilities. These facilities are among the largest in India in their pharmaceutical segment. The products manufactured and supplied for Chile are of the same high quality supplied to 170+ countries, ensuring quality and experience in the continuous supply of high-standard medicines.',
       'about.why.p2': 'Divine Healthcare SpA bases its operations and future growth on strict compliance with local and international health regulations, aiming to lead requirements such as bioequivalence and therapeutic equivalence. We represent Innovation, Quality, and Service.',

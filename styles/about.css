@@ -20,10 +20,18 @@
 }
 
 body {
-  font-family: "Poppins", sans-serif;
+  font-family: sans-serif;
   line-height: 1.6;
   color: var(--text-color);
   background-color: var(--bg-color);
+}
+
+/* Apply Poppins to content sections */
+.about-hero,
+.about-section,
+.story-section,
+.why-choose-us {
+  font-family: "Poppins", sans-serif;
 }
 
 /* Navigation (Same as existing) */
@@ -58,6 +66,7 @@ body {
   border: none;
   cursor: pointer;
   padding: 10px;
+  z-index: 1001;
 }
 
 .hamburger .line {
@@ -67,6 +76,18 @@ body {
   background-color: var(--text-color);
   margin: 5px 0;
   transition: var(--transition);
+}
+
+.hamburger.active .line:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.hamburger.active .line:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active .line:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
 }
 
 .nav-links ul {

@@ -386,8 +386,8 @@ body {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 14px 32px;
-  font-size: 1rem;
+  padding: 10px 24px; /* Reduced padding */
+  font-size: 0.9rem; /* Reduced font size */
   font-weight: 600;
   border-radius: 50px;
   text-decoration: none;

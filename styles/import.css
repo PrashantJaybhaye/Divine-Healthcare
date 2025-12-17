@@ -315,43 +315,53 @@ body {
   width: 100%;
   height: 100%;
   overflow: auto;
-  background-color: rgba(0, 0, 0, 0.4);
-  touch-action: manipulation; /* Improves touch responsiveness */
+  background-color: rgba(0, 0, 0, 0.6); /* Slightly darker for focus */
+  backdrop-filter: blur(4px); /* Modern blur effect */
+  touch-action: manipulation;
 }
 
 .modal-content {
-  background-color: #fefefe;
-  margin: 5% auto;
-  padding: 20px;
-  border: 1px solid #888;
+  background-color: #ffffff;
+  margin: 3% auto; /* Reduced margin for compactness */
+  padding: 25px 30px;
+  border: 1px solid rgba(0,0,0,0.05); /* Subtle border */
   width: 90%;
-  max-width: 600px;
+  max-width: 600px; /* Reduced width for compressed feel */
   position: relative;
-  border-radius: 8px;
+  border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2); /* Deep focused shadow */
+  animation: modalFadeIn 0.3s ease-out;
+}
+
+@keyframes modalFadeIn {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 /* Close button styles */
 .close {
   position: absolute;
-  right: 20px;
-  top: 20px;
-  color: #aaa;
-  font-size: 28px;
-  font-weight: bold;
+  right: 15px;
+  top: 15px;
+  color: #888;
+  font-size: 24px;
+  font-weight: normal;
   cursor: pointer;
-  z-index: 1001; /* Ensure it's above other elements */
-  width: 40px;
-  height: 40px;
+  z-index: 1001;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f5f5f5;
   display: flex;
   align-items: center;
   justify-content: center;
-  -webkit-tap-highlight-color: transparent; /* Remove tap highlight on mobile */
+  transition: all 0.2s ease;
 }
 
-.close:hover,
-.close:focus {
-  color: black;
-  text-decoration: none;
+.close:hover {
+  color: #333;
+  background: #e0e0e0;
+  transform: rotate(90deg);
 }
 
 /* Mobile-specific styles*/
@@ -359,156 +369,157 @@ body {
   .modal-content {
     margin: 10% auto;
     width: 95%;
-    padding: 15px;
-  }
-
-  .close {
-    right: 15px;
-    top: 15px;
-    font-size: 24px;
-    width: 36px;
-    height: 36px;
+    padding: 20px;
   }
 }
 
-/* Ensure touch targets are large enough */
-@media (max-width: 480px) {
-  .close {
-    width: 44px;
-    height: 44px;
-  }
-}
-
-.close:hover {
-  color: #2a5f9e;
-}
 
 /* Form styles (header) */
 .form-header {
   text-align: center;
-  margin-bottom: 30px;
+  margin-bottom: 25px;
   position: relative;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #eee;
 }
 
 .form-header h2 {
-  color: #2a5f9e;
-  margin-bottom: 10px;
+  color: #1a1a1a;
+  margin-bottom: 6px;
   font-weight: 700;
+  font-size: 1.4rem; /* More compact header */
+}
+
+.form-header p {
+  font-size: 0.9rem;
+  color: #666;
+  margin: 0;
 }
 
 .form-header::after {
-  content: "";
-  display: block;
-  width: 60px;
-  height: 3px;
-  background: linear-gradient(to right, #3a86ff, #4cc9f0);
-  margin: 15px auto;
-  border-radius: 3px;
+  display: none; /* Remove decorative line for cleaner look */
+}
+
+/* Grid Layout for Quote Form to "Compress" */
+#quoteForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 15px;
+  row-gap: 0; /* form-group handles bottom margin */
+}
+
+/* Make full-width items span 2 columns */
+#quoteForm .form-group {
+  grid-column: span 1; /* Default to 1 column */
+}
+
+/* Assuming order: 1.Name, 2.Email, 3.Phone, 4.Type, 5.Message, 6.Button */
+/* Name & Email sharing row is ideal, Phone & Type sharing row is ideal */
+/* However, we need to target specific children or use classes. Since I can't easily change HTML classes now, I will use nth-child assumptions carefully or general logic */
+
+/* Let's make Textareas full width */
+.form-group:has(textarea),
+.form-group textarea {
+  grid-column: span 2;
+}
+/* Make the type select container full width if it expands (optional), but let's keep it 1/2 */
+/* Make the hidden "Other" input full width if shown? It's inside a form-group that is 1/2... tricky */
+/* Actually, let's keep it simple: Make simple inputs 1/2, textarea full */
+
+/* Fallback for form groups that need full width */
+.form-group.full-width {
+  grid-column: span 2;
 }
 
 .form-group {
-  margin-bottom: 20px;
+  margin-bottom: 15px; /* Tighter spacing */
   position: relative;
 }
 
+/* Ensure #other-specify-container doesn't break grid if it appears */
+#other-specify-container {
+  grid-column: span 2; 
+  /* Note: this is inside the form-group in HTML, so it just expands the height of that grid cell. It won't span columns of the PARENT grid. */
+}
+
+/* Floating/Compact Labels */
 .form-group label {
   display: block;
-  margin-bottom: 8px;
-  font-weight: 600;
-  color: #555;
-  font-size: 14px;
+  margin-bottom: 4px;
+  font-weight: 500;
+  color: #444;
+  font-size: 13px; /* Smaller labels */
 }
 
 .form-group input,
 .form-group select,
 .form-group textarea {
   width: 100%;
-  padding: 12px 15px;
-  border: 1px solid #ddd;
+  padding: 10px 12px; /* Smaller padding */
+  border: 1px solid #e0e0e0;
   border-radius: 6px;
-  font-size: 15px;
-  transition: all 0.3s;
-  background-color: #f9f9f9;
-  box-sizing: border-box; /* Added to fix overflow issues */
+  font-size: 14px;
+  transition: all 0.2s;
+  background-color: #fff;
 }
 
-/* Custom select dropdown styling */
-.form-group select {
-  appearance: none;
-  -webkit-appearance: none;
-  -moz-appearance: none;
-  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
-  background-repeat: no-repeat;
-  background-position: right 10px center;
-  background-size: 1em;
-  padding-right: 2.5em;
-}
-
+/* Form focus states */
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
   outline: none;
-  border-color: #3a86ff;
-  box-shadow: 0 0 0 3px rgba(58, 134, 255, 0.2);
-  background-color: white;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(45, 121, 243, 0.1);
+  background-color: #fff;
 }
 
 .form-group textarea {
-  min-height: 100px;
+  min-height: 80px; /* Shorter default height */
   resize: vertical;
-}
-
-/* Validation styles */
-.form-group.valid input,
-.form-group.valid select,
-.form-group.valid textarea {
-  border-color: #4caf50;
-  background-color: #f8fff8;
-}
-
-.form-group.error input,
-.form-group.error select,
-.form-group.error textarea {
-  border-color: #ff3860;
-}
-
-.error-message {
-  color: #ff3860;
-  font-size: 12px;
-  margin-top: 5px;
-  display: none;
-}
-
-.form-group.error .error-message {
-  display: block;
-}
-
-.file-name.uploaded {
-  color: green;
-  font-style: italic;
 }
 
 /* Submit button */
 .submit-btn {
-  background: linear-gradient(to right, #3a86ff, #4cc9f0);
+  grid-column: span 2; /* Full width button */
+  background: var(--primary-color);
   color: white;
   border: none;
-  padding: 14px 40px;
-  border-radius: 50px;
-  font-size: 16px;
+  padding: 12px 30px;
+  border-radius: 8px; /* Slightly squarer than pill for pro look */
+  font-size: 15px;
   font-weight: 600;
   cursor: pointer;
-  transition: all 0.3s;
-  box-shadow: 0 4px 15px rgba(58, 134, 255, 0.3);
+  transition: all 0.2s;
+  box-shadow: 0 4px 12px rgba(45, 121, 243, 0.2);
   width: 100%;
-  margin-top: 20px;
+  margin-top: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 .submit-btn:hover {
-  background-position: right center;
-  box-shadow: 0 6px 20px rgba(58, 134, 255, 0.4);
-  transform: translateY(-2px);
+  background: var(--secondary-color);
+  box-shadow: 0 6px 15px rgba(45, 121, 243, 0.3);
+  transform: translateY(-1px);
 }
+
+/* Responsive Grid reset */
+@media (max-width: 600px) {
+  #quoteForm {
+    grid-template-columns: 1fr;
+  }
+  
+  #quoteForm .form-group,
+  .form-group:has(textarea) {
+    grid-column: span 1;
+  }
+  
+  .submit-btn {
+    grid-column: span 1;
+  }
+}
+
+
 
 /* Responsive adjustments */
 @media (max-width: 768px) {

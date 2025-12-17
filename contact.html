@@ -165,22 +165,75 @@
                         <div class="form-row">
                             <div class="form-group">
                                 <label for="name" data-i18n="contact.form.label.name">Nombre completo*</label>
-                                <input type="text" id="name" name="Full Name" required>
+                                <input type="text" id="name" name="Full Name" placeholder="Ej. Juan Pérez"
+                                    data-i18n="[placeholder]contact.form.placeholder.name" required>
                             </div>
                             <div class="form-group">
                                 <label for="email" data-i18n="contact.form.label.email">Correo electrónico*</label>
-                                <input type="email" id="email" name="Email" required>
+                                <input type="email" id="email" name="Email" placeholder="nombre@ejemplo.com"
+                                    data-i18n="[placeholder]contact.form.placeholder.email" required>
                             </div>
                         </div>
 
                         <div class="form-group full-width">
                             <label for="phone" data-i18n="contact.form.label.phone">Número de teléfono*</label>
-                            <div class="phone-input-wrapper">
-                                <input type="number" id="country-code" name="Country code" placeholder="+1"
-                                    class="country-code" maxlength="4" required>
-                                <input type="tel" id="phone" name="WhatsApp Number" class="phone-number" minlength="10"
-                                    required>
-                            </div>
+
+                            <!-- Input for intl-tel-input -->
+                            <input type="tel" id="phone" name="phone_display" class="phone-number" style="width: 100%;"
+                                placeholder="9 1234 5678" data-i18n="[placeholder]contact.form.placeholder.phone"
+                                required>
+                            <!-- Hidden input to store full international number -->
+                            <input type="hidden" name="WhatsApp Number" id="full_phone">
+
+                            <!-- Load intl-tel-input CSS & JS -->
+                            <link rel="stylesheet"
+                                href="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/css/intlTelInput.css">
+                            <style>
+                                .iti {
+                                    width: 100%;
+                                    display: block;
+                                }
+
+                                .iti__flag {
+                                    background-image: url("https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/img/flags.png");
+                                }
+
+                                @media (-webkit-min-device-pixel-ratio: 2),
+                                (min-resolution: 192dpi) {
+                                    .iti__flag {
+                                        background-image: url("https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/img/flags@2x.png");
+                                    }
+                                }
+
+                                .iti__country-list {
+                                    z-index: 100 !important;
+                                }
+
+                                /* Ensure dropdown is visible */
+                            </style>
+                            <script
+                                src="https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/intlTelInput.min.js"></script>
+                            <script>
+                                document.addEventListener("DOMContentLoaded", function () {
+                                    const input = document.querySelector("#phone");
+                                    const hiddenInput = document.querySelector("#full_phone");
+
+                                    if (input) {
+                                        const iti = window.intlTelInput(input, {
+                                            initialCountry: "cl",
+                                            preferredCountries: ["cl", "us", "br", "ar", "pe", "co"],
+                                            separateDialCode: true,
+                                            utilsScript: "https://cdn.jsdelivr.net/npm/intl-tel-input@18.2.1/build/js/utils.js",
+                                        });
+
+                                        const updateNumber = () => {
+                                            if (hiddenInput) hiddenInput.value = iti.getNumber();
+                                        };
+                                        input.addEventListener('change', updateNumber);
+                                        input.addEventListener('keyup', updateNumber);
+                                    }
+                                });
+                            </script>
                         </div>
 
                         <div class="form-group">
@@ -200,7 +253,9 @@
                         </div>
                         <div class="form-group full-width">
                             <label for="message" data-i18n="contact.form.label.message">Su mensaje*</label>
-                            <textarea id="message" name="Message" rows="6" required></textarea>
+                            <textarea id="message" name="Message" rows="6"
+                                placeholder="Escriba su mensaje detallado aquí..."
+                                data-i18n="[placeholder]contact.form.placeholder.message" required></textarea>
                         </div>
 
                         <div class="form-footer">
@@ -223,11 +278,14 @@
                         </div>
                     </form>
 
-                    <div class="direct-contact">
-                        <p data-i18n="contact.direct.p">O contáctenos directamente:</p>
-                        <a href="https://wa.me/56933990606" class="whatsapp-btn" target="_blank">
-                            <i class="fab fa-whatsapp"></i> <span data-i18n="contact.direct.whatsapp">Envíanos un
-                                mensaje por WhatsApp</span>
+                    <div class="direct-contact-modern">
+                        <div class="contact-separator">
+                            <span data-i18n="contact.direct.p">O contáctenos directamente</span>
+                        </div>
+                        <a href="https://wa.me/56933990606" class="whatsapp-btn-modern" target="_blank"
+                            rel="noopener noreferrer">
+                            <i class="fab fa-whatsapp"></i>
+                            <span data-i18n="contact.direct.whatsapp">Chat en WhatsApp</span>
                         </a>
                     </div>
                 </div>

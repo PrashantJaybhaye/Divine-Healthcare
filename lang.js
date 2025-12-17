@@ -110,6 +110,10 @@
       'contact.form.label.message': 'Su mensaje*',
       'contact.form.submit': 'Enviar mensaje',
       'contact.form.note': '* Campos requeridos',
+      'contact.form.placeholder.name': 'Ej. Juan Pérez',
+      'contact.form.placeholder.email': 'nombre@ejemplo.com',
+      'contact.form.placeholder.phone': '9 1234 5678',
+      'contact.form.placeholder.message': 'Escriba su mensaje detallado aquí...',
       'contact.direct.p': 'O contáctenos directamente:',
       'contact.direct.whatsapp': 'Envíanos un mensaje por WhatsApp',
       'contact.locations.h2': 'Nuestras ubicaciones',
@@ -459,6 +463,10 @@
       'contact.form.label.message': 'Your message*',
       'contact.form.submit': 'Send Message',
       'contact.form.note': '* Required fields',
+      'contact.form.placeholder.name': 'Ex. John Doe',
+      'contact.form.placeholder.email': 'name@example.com',
+      'contact.form.placeholder.phone': '9 1234 5678',
+      'contact.form.placeholder.message': 'Write your detailed message here...',
       'contact.direct.p': 'Or contact us directly:',
       'contact.direct.whatsapp': 'Send us a message on WhatsApp',
       'contact.locations.h2': 'Our locations',
@@ -713,13 +721,25 @@
     const dict = translations[lang] || translations[DEFAULT_LANG];
     document.documentElement.setAttribute('lang', lang === 'en' ? 'en' : 'es');
 
-    // Translate text content
-    // IMPORTANT: Skip elements that specify data-i18n-attr (they will be handled below),
-    // and skip form controls (input/textarea/select) to avoid inserting inner text that
-    // becomes their value, which would duplicate placeholders.
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
-      const key = el.getAttribute('data-i18n');
-      if (!dict[key]) return;
+      let rawKey = el.getAttribute('data-i18n');
+      
+      // Handle [attr]key syntax (e.g. "[placeholder]contact.form.name")
+      if (rawKey.startsWith('[')) {
+        const match = rawKey.match(/^\[([^\]]+)\](.*)$/);
+        if (match) {
+           const attr = match[1];
+           const key = match[2];
+           if (dict[key]) {
+             el.setAttribute(attr, dict[key]);
+           }
+           return;
+        }
+      }
+
+      // Existing logic for standard text keys
+      if (!dict[rawKey]) return;
+      
       const tag = el.tagName.toLowerCase();
       if (el.hasAttribute('data-i18n-attr')) {
         return; // attribute translation handled in the next pass
@@ -728,13 +748,13 @@
         return; // do not set textContent/innerHTML on form controls
       }
       if (el.hasAttribute('data-i18n-html')) {
-        el.innerHTML = dict[key];
+        el.innerHTML = dict[rawKey];
       } else {
-        el.textContent = dict[key];
+        el.textContent = dict[rawKey];
       }
     });
 
-    // Translate attributes like placeholder, title, value, etc.
+    // Translate attributes like placeholder, title, value, etc. (Legacy support)
     document.querySelectorAll('[data-i18n-attr]').forEach(function (el) {
       const key = el.getAttribute('data-i18n');
       const attr = el.getAttribute('data-i18n-attr');

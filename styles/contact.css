@@ -420,6 +420,7 @@ body {
   font-size: 0;
   margin: 0;
   transition: all 0.3s ease;
+  text-decoration: none;
 }
 
 /* FontAwesome Arrow */

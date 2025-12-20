@@ -80,7 +80,7 @@
       'about.certs.p': 'Cumpliendo con los más altos estándares de calidad global',
       'about.why.badge': 'Por qué elegirnos',
       'about.why.h2': '¿Por qué elegir Divine Healthcare?',
-      'about.why.p1': 'Los productos terminados de Divine Healthcare se fabrican en plantas de fabricación aprobadas por la OMS, la UE, la FDA y el PIC. Estas instalaciones se encuentran entre las más grandes de la India en su segmento farmacéutico. Los productos fabricados y suministrados para Chile son de la misma alta calidad que se suministran en 170 países y más, lo que garantiza la calidad y la experiencia en el suministro continuo de medicamentos de alta calidad.',
+      'about.why.p1': 'Los productos terminados de Divine Healthcare se fabrican en plantas de fabricación aprobadas por la OMS, la UE, la FDA y el PIC. Estas instalaciones se encuentran entre las más grandes de la India en su segmento farmacéutico. Los productos fabricados y suministrados para Chile son de la misma alta calidad que se suministran en más de 170 países, lo que garantiza la calidad y la experiencia.',
       'about.why.p2': 'Divine Healthcare SpA basa sus operaciones y su crecimiento futuro en el estricto cumplimiento de las normativas sanitarias locales e internacionales, buscando estar a la vanguardia en requisitos como la bioequivalencia y la equivalencia terapéutica. Representamos Innovación, Calidad y Servicio.',
 
       // Contact page
@@ -433,7 +433,7 @@
       'about.certs.p': 'Meeting the highest global quality standards',
       'about.why.badge': 'Why Us',
       'about.why.h2': 'Why choose Divine Healthcare?',
-      'about.why.p1': 'Divine Healthcare’s finished products are manufactured in WHO, EU, USFDA and PICs approved facilities. These facilities are among the largest in India in their pharmaceutical segment. The products manufactured and supplied for Chile are of the same high quality supplied to 170+ countries, ensuring quality and experience in the continuous supply of high-standard medicines.',
+      'about.why.p1': 'The finished products of Divine Healthcare are manufactured in production facilities approved by the WHO, the EU, the FDA, and the PIC. These facilities are among the largest in India within the pharmaceutical segment. The products manufactured and supplied to Chile are of the same high quality as those supplied to more than 170 countries, ensuring quality and expertise.',
       'about.why.p2': 'Divine Healthcare SpA bases its operations and future growth on strict compliance with local and international health regulations, aiming to lead requirements such as bioequivalence and therapeutic equivalence. We represent Innovation, Quality, and Service.',
 
       // Contact page

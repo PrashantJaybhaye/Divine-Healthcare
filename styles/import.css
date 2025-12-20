@@ -3278,6 +3278,118 @@ body {
   color: var(--text-color);
 }
 
+/* ======================
+    FINAL HEADER CONTACT REFACTOR (COMPRESSED)
+   ====================== */
+
+/* Container */
+.contact-info {
+  display: flex !important;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap; 
+  gap: 10px; /* Reduced specific gap */
+  width: 100%;
+  max-width: 100%;
+  padding: 0; /* Remove padding */
+}
+
+/* Individual Blocks */
+.contact-block {
+  display: flex;
+  align-items: center; 
+  gap: 8px; /* Tighter gap */
+  text-align: left;
+}
+
+.contact-block.vertical-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 2px; /* Very tight spacing between phone and email */
+}
+
+.contact-row {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* Tighter gap */
+}
+
+/* Text Group */
+.contact-text-group {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2; /* Tighter line height */
+}
+
+.contact-text-group span {
+  display: block;
+  font-size: 0.8rem; /* Smaller font */
+  color: #555;
+  white-space: normal;
+}
+
+/* Icons */
+.contact-info i {
+  color: #2d79f3;
+  font-size: 14px; /* Smaller icons */
+  width: 18px; 
+  text-align: center;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+/* Desktop Specific: Force Single Line for Large Screens */
+@media (min-width: 992px) {
+  .contact-info {
+    flex-wrap: nowrap; /* Prevent wrapping on large screens */
+    justify-content: center; /* Center the whole bar if space allows, or space-between */
+    gap: 30px; /* More breathing room on desktop */
+  }
+
+  /* Unstack Phone and Email on large screens */
+  .contact-block.vertical-stack {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px; /* Space between Phone and Email */
+    border-right: 1px solid #ddd; /* Optional: Separator */
+    padding-right: 20px;
+  }
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .social-bar .container {
+      padding: 0 15px;
+  }
+
+  .contact-info {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px; /* Reduced gap */
+    padding: 8px 0;
+  }
+
+  .contact-block {
+    width: 100%;
+    align-items: flex-start; 
+  }
+
+  .contact-block > i {
+      margin-top: 2px; /* Adjusted for smaller font */
+  }
+
+  .contact-block.vertical-stack {
+      width: 100%;
+      gap: 6px;
+  }
+
+  .contact-row {
+      width: 100%;
+      align-items: center; 
+  }
+}
 /* Adjustments for iPad and smaller screens */
 @media (max-width: 992px) {
   /* Hero Section adjustments */

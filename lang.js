@@ -64,7 +64,7 @@
       'about.hero.h1': 'Acerca de Divine Healthcare',
       'about.hero.subtitle': 'Impulsados por la innovación, guiados por el cuidado.',
       'about.team.h2': 'Acerca de nuestro equipo',
-      'about.team.p1': 'Divine y su grupo cuentan con más de 40 empleados, de los cuales 18 se dedican al área comercial y al equipo de ventas. Tenemos cobertura total en Chile, concentrándonos en las tres regiones que abarcan el 75% del mercado.',
+      'about.team.p1': 'Divine Healthcare y su grupo cuentan con más de 40 empleados, de los cuales 18 se dedican al área comercial y al equipo de ventas. Tenemos cobertura total en Chile, concentrándonos en las tres regiones que abarcan el 75% del mercado.',
       'about.team.p2': 'La estructura está diseñada para funcionar en equipo y ofrecer a nuestros clientes los mejores servicios. Contamos con un equipo completo de regulación y farmacovigilancia, licitaciones hospitalarias de ventas y marketing, y un departamento financiero.',
       'about.team.p3': 'Disponemos de un sistema interno de despacho y entrega con más de 7.000 posiciones para pallets.',
       'about.story.h2': 'Nuestra Historia',
@@ -126,7 +126,7 @@
       'infra.hero.h1': 'Nuestra infraestructura',
       'infra.hero.p': 'Instalaciones de última generación para la excelencia en la atención médica',
       'infra.content.badge': 'Excelencia Operativa',
-      'infra.content.h2': 'Infraestructura de atención médica divina',
+      'infra.content.h2': 'Infraestructura de Divine Healthcare',
       'infra.content.p1': 'Un actor reciente pero como grupo, con más de 2 décadas de experiencia en el mercado chileno. Hemos creado un entorno sólido para el negocio y configurar uno de los mejores almacenes de su clase y un robot de despacho sin demoras Sistemas.',
       'infra.content.p2': 'Hoy en día ofrecemos productos de alta calidad para nuestros clientes, además de flexibilidad y apertura a diferentes modelos de negocio, con servicios 360° a diferencia de otros laboratorios del mercado.',
       'infra.content.p3': 'Una clave para diferenciarnos es el servicio; Ayudamos a nuestros clientes en cada paso del negocio y garantizar la completa satisfacción. Se logra nuestro crecimiento continuo a través de la importancia del producto. Como empresa, cada producto y cada cliente tiene valor y es esencial para nuestro crecimiento.',
@@ -185,7 +185,7 @@
       'import.cat.hosp.p': '¿Buscas un tratamiento para un paciente de tu institución que no está disponible en Chile?',
       'quote.content.title1': 'Quienes somos',
       'quote.content.button.1': 'Inicio > quienes somos',
-      'feature.section.who1': 'Divine es una empresa con sede en Chile que se enfoca en ayudar a los pacientes y acceder a tratamientos con un bajo costo. Con más de 25 años de experiencia, nuestra misión es conectar a las personas con las soluciones médicas globales más efectivas.',
+      'feature.section.who1': 'Divine Healthcare es una empresa con sede en Chile que se enfoca en ayudar a los pacientes y acceder a tratamientos con un bajo costo. Con más de 25 años de experiencia, nuestra misión es conectar a las personas con las soluciones médicas globales más efectivas.',
 
       // Header info (ES)
       'header.address.line1': 'Av. Pedro de Valdivia 273, Oficina 1304-1305',
@@ -328,7 +328,7 @@
       'chatbot.agent_title': 'Divine Healthcare Bot',
       'chatbot.agent_online': ' (En línea)',
       'chatbot.agent_small': 'Normalmente responde en unos minutos.',
-      'chatbot.welcome1': '¡Hola! Bienvenido a Divina Salud. ¿Cómo podemos ayudarle hoy?',
+      'chatbot.welcome1': '¡Hola! Bienvenido a Divine Healthcare. ¿Cómo podemos ayudarle hoy?',
       'chatbot.welcome2': 'Puede escribir su pregunta o hacer clic en cualquiera de las preguntas rápidas a continuación.',
       'chatbot.input_placeholder': 'Escribe tu mensaje...',
       'chatbot.quick.hours': 'Horas de trabajo',
@@ -417,7 +417,7 @@
       'about.hero.h1': 'About Divine Healthcare',
       'about.hero.subtitle': 'Driven by innovation, guided by care.',
       'about.team.h2': 'About our team',
-      'about.team.p1': 'Divine and its group have over 40 employees, of which 18 are dedicated to commercial and sales teams. We have full coverage in Chile, focusing on the three regions that cover 75% of the market.',
+      'about.team.p1': 'Divine Healthcare and its group have over 40 employees, of which 18 are dedicated to commercial and sales teams. We have full coverage in Chile, focusing on the three regions that cover 75% of the market.',
       'about.team.p2': 'Our structure is designed to work as a team and offer our clients the best services. We have a complete team for regulatory affairs and pharmacovigilance, hospital tenders, sales and marketing, and a finance department.',
       'about.team.p3': 'We have an internal dispatch and delivery system with more than 7,000 pallet positions.',
       'about.story.h2': 'Our Story',
@@ -538,7 +538,7 @@
       'import.cat.hosp.p': 'Looking for a treatment for a patient in your institution that is unavailable in Chile?',
       'quote.content.title1': 'Who we are',
       'quote.content.button.1': 'Home > who we are',
-      'feature.section.who1': 'Divine is a company based in Chile that focuses on helping patients access treatments at a low cost. With more than 25 years of experience, our mission is to connect people with the most effective global medical solutions.',
+      'feature.section.who1': 'Divine Healthcare is a company based in Chile that focuses on helping patients access treatments at a low cost. With more than 25 years of experience, our mission is to connect people with the most effective global medical solutions.',
 
       // Header info (EN)
       'header.address.line1': 'Av. Pedro de Valdivia 273, Office 1304-1305',

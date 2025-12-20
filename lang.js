@@ -185,7 +185,7 @@
       'import.cat.hosp.p': '¿Buscas un tratamiento para un paciente de tu institución que no está disponible en Chile?',
       'quote.content.title1': 'Quienes somos',
       'quote.content.button.1': 'Inicio > quienes somos',
-      'feature.section.who1': 'Divine es una empresa con sede en Chile que se enfoca en ayudar a los pacientes a acceder a tratamientos con un bajo costo. Con más de 25 años de experiencia, nuestra misión es conectar a las personas con las soluciones médicas globales más efectivas.',
+      'feature.section.who1': 'Divine es una empresa con sede en Chile que se enfoca en ayudar a los pacientes y acceder a tratamientos con un bajo costo. Con más de 25 años de experiencia, nuestra misión es conectar a las personas con las soluciones médicas globales más efectivas.',
 
       // Header info (ES)
       'header.address.line1': 'Av. Pedro de Valdivia 273, Oficina 1304-1305',
@@ -723,23 +723,23 @@
 
     document.querySelectorAll('[data-i18n]').forEach(function (el) {
       let rawKey = el.getAttribute('data-i18n');
-      
+
       // Handle [attr]key syntax (e.g. "[placeholder]contact.form.name")
       if (rawKey.startsWith('[')) {
         const match = rawKey.match(/^\[([^\]]+)\](.*)$/);
         if (match) {
-           const attr = match[1];
-           const key = match[2];
-           if (dict[key]) {
-             el.setAttribute(attr, dict[key]);
-           }
-           return;
+          const attr = match[1];
+          const key = match[2];
+          if (dict[key]) {
+            el.setAttribute(attr, dict[key]);
+          }
+          return;
         }
       }
 
       // Existing logic for standard text keys
       if (!dict[rawKey]) return;
-      
+
       const tag = el.tagName.toLowerCase();
       if (el.hasAttribute('data-i18n-attr')) {
         return; // attribute translation handled in the next pass

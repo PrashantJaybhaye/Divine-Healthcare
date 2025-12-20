@@ -114,40 +114,24 @@ body {
 }
 
 /* Navigation */
-.navbar {
-  background-color: #fff;
-  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-  padding: 15px 0;
-  top: 0;
-  z-index: 1000;
-}
-
-.navbar .container {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.brand-logo img {
-  height: 60px;
-  width: auto;
-  object-fit: contain;
-  transition: var(--transition);
-}
-
 /* Navigation */
 .navbar {
   background-color: #fff;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
-  padding: 15px 0;
+  position: sticky;
+  width: 100%;
   top: 0;
   z-index: 1000;
 }
 
-.navbar .container {
+.nav-container {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 15px 20px;
+  height: 80px;
+  max-width: 1200px;
+  margin: 0 auto;
 }
 
 .brand-logo img {
@@ -156,6 +140,8 @@ body {
   object-fit: contain;
   transition: var(--transition);
 }
+
+
 .hamburger {
   display: none;
   background: none;

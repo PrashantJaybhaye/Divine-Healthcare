@@ -344,7 +344,7 @@ body {
 
 .hero-title {
   font-size: clamp(2.5rem, 5vw, 4.5rem);
-  font-weight: 700;
+  font-weight: 800;
   line-height: 1.1;
   margin-bottom: 1.5rem;
   letter-spacing: -1px;
@@ -702,7 +702,7 @@ body {
   color: #ffffff;
   font-size: clamp(1rem, 1.2vw, 1.2rem);
   line-height: 1.6;
-  font-weight: 400;
+  font-weight: 300;
   cursor: pointer;
   transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
   display: inline-block;

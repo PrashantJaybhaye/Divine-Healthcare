@@ -6,9 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./styles/about.css">
     <link rel="icon" type="image/png" href="./assets/favicon.png" id="favicon">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link rel="preload" as="image" href="./assets/about.jpeg">
+
     <title>About Us | Divine Healthcare</title>
     <style>
         /* Minimal, form-specific helper styles (copied from index.html) */
@@ -54,7 +55,7 @@
         <nav class="navbar">
             <div class="nav-container">
                 <a href="index.html" class="brand-logo">
-                    <img src="./assets/logo.png" alt="Divine Healthcare Logo">
+                    <img src="./assets/logo.png" alt="Divine Healthcare Logo" fetchpriority="high">
                 </a>
                 <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
                     <span class="line"></span>
@@ -148,7 +149,7 @@
                     <div class="story-image fade-in-right">
                         <div class="image-frame">
                             <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80"
-                                alt="Divine Healthcare Research Facility">
+                                alt="Divine Healthcare Research Facility" loading="lazy">
                         </div>
                     </div>
                 </div>
@@ -184,13 +185,13 @@
 
                     <div class="cert-logos-container fade-in-up">
                         <div class="cert-logos">
-                            <img src="./assets/FDA.jpg" alt="FDA Approved" class="cert-logo">
+                            <img src="./assets/FDA.jpg" alt="FDA Approved" class="cert-logo" loading="lazy">
                         </div>
                         <div class="cert-logos">
-                            <img src="./assets/gmp.png" alt="PICS" class="cert-logo">
+                            <img src="./assets/gmp.png" alt="PICS" class="cert-logo" loading="lazy">
                         </div>
                         <div class="cert-logos">
-                            <img src="./assets/pics.png" alt="GMP" class="cert-logo">
+                            <img src="./assets/pics.png" alt="GMP" class="cert-logo" loading="lazy">
                         </div>
                     </div>
 
@@ -228,7 +229,8 @@
                     </div>
                     <div class="image-content fade-in-right">
                         <div class="image-frame">
-                            <img src="./assets/aboutt.svg" alt="About Divine Healthcare" class="floating-image">
+                            <img src="./assets/aboutt.svg" alt="About Divine Healthcare" class="floating-image"
+                                loading="lazy">
                         </div>
                     </div>
                 </div>
@@ -245,7 +247,7 @@
         <div class="footer-container">
             <div class="footer-main">
                 <div class="footer-brand">
-                    <img src="./assets/logo.png" alt="Divine Healthcare Logo" class="footer-logo">
+                    <img src="./assets/logo.png" alt="Divine Healthcare Logo" class="footer-logo" loading="lazy">
                     <p class="footer-description" data-i18n="footer.description">
                         Nuestra Visión es que nuestros productos posean certificación emitida por las más altas agencias
                         reguladoras manteniendo precios asequibles para las instituciones y pacientes con más de 2

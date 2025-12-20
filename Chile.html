@@ -6,7 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./styles/Chile.css">
     <link rel="icon" type="image/png" href="./assets/favicon.png" id="favicon">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preload" as="image" href="./assets/chile2.jpg">
     <title>Chile Presence | Divine Healthcare</title>
     <style>
         /* Minimal, form-specific helper styles (copied from index.html) */
@@ -52,7 +54,7 @@
         <nav class="navbar">
             <div class="nav-container">
                 <a href="index.html" class="brand-logo">
-                    <img src="./assets/logo.png" alt="Divine Healthcare Logo">
+                    <img src="./assets/logo.png" alt="Divine Healthcare Logo" fetchpriority="high">
                 </a>
                 <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
                     <span class="line"></span>
@@ -116,7 +118,7 @@
                     <h2 data-i18n="chile.map.h2">Nuestra ubicación</h2>
                 </div>
                 <div class="map-container fade-in-up">
-                    <iframe
+                    <iframe loading="lazy"
                         src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d13293408.594429525!2d-75!3d-30!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1716160000000!5m2!1sen!2sus"
                         allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
                     </iframe>
@@ -131,35 +133,49 @@
                 <div class="partners-container fade-in-up">
                     <div class="partners-marquee">
                         <div class="partners-track">
-                            <div class="partner-item"><img src="./assets/cenabast-1.jpg" alt="Cenabast"></div>
-                            <div class="partner-item"><img src="./assets/Hosital.jpg" alt="Hospital"></div>
-                            <div class="partner-item"><img src="./assets/red de.jpg" alt="Red de Salud"></div>
+                            <div class="partner-item"><img src="./assets/cenabast-1.jpg" alt="Cenabast" loading="lazy">
+                            </div>
+                            <div class="partner-item"><img src="./assets/Hosital.jpg" alt="Hospital" loading="lazy">
+                            </div>
+                            <div class="partner-item"><img src="./assets/red de.jpg" alt="Red de Salud" loading="lazy">
+                            </div>
                             <div class="partner-item"><img src="./assets/HOSPITALES-DE-CHILE.jpg"
-                                    alt="Hospitales de Chile">
+                                    alt="Hospitales de Chile" loading="lazy">
                             </div>
-                            <div class="partner-item"><img src="./assets/Clinica.jpg" alt="Clínica"></div>
-                            <div class="partner-item"><img src="./assets/Ahumada.jpg" alt="Ahumada"></div>
-                            <div class="partner-item"><img src="./assets/salcobrand.jpg" alt="Salcobrand"></div>
-                            <div class="partner-item"><img src="./assets/ECO.jpg" alt="ECO"></div>
+                            <div class="partner-item"><img src="./assets/Clinica.jpg" alt="Clínica" loading="lazy">
+                            </div>
+                            <div class="partner-item"><img src="./assets/Ahumada.jpg" alt="Ahumada" loading="lazy">
+                            </div>
+                            <div class="partner-item"><img src="./assets/salcobrand.jpg" alt="Salcobrand"
+                                    loading="lazy"></div>
+                            <div class="partner-item"><img src="./assets/ECO.jpg" alt="ECO" loading="lazy"></div>
                             <div class="partner-item"><img src="./assets/Clinica-universidad.jpg"
-                                    alt="Clínica Universidad">
+                                    alt="Clínica Universidad" loading="lazy">
                             </div>
-                            <div class="partner-item"><img src="./assets/cruzverde.png" alt="cruzverde"></div>
+                            <div class="partner-item"><img src="./assets/cruzverde.png" alt="cruzverde" loading="lazy">
+                            </div>
                             <!-- Duplicate for seamless looping -->
-                            <div class="partner-item"><img src="./assets/cenabast-1.jpg" alt="Cenabast"></div>
-                            <div class="partner-item"><img src="./assets/Hosital.jpg" alt="Hospital"></div>
-                            <div class="partner-item"><img src="./assets/red de.jpg" alt="Red de Salud"></div>
+                            <div class="partner-item"><img src="./assets/cenabast-1.jpg" alt="Cenabast" loading="lazy">
+                            </div>
+                            <div class="partner-item"><img src="./assets/Hosital.jpg" alt="Hospital" loading="lazy">
+                            </div>
+                            <div class="partner-item"><img src="./assets/red de.jpg" alt="Red de Salud" loading="lazy">
+                            </div>
                             <div class="partner-item"><img src="./assets/HOSPITALES-DE-CHILE.jpg"
-                                    alt="Hospitales de Chile">
+                                    alt="Hospitales de Chile" loading="lazy">
                             </div>
-                            <div class="partner-item"><img src="./assets/Clinica.jpg" alt="Clínica"></div>
-                            <div class="partner-item"><img src="./assets/Ahumada.jpg" alt="Ahumada"></div>
-                            <div class="partner-item"><img src="./assets/salcobrand.jpg" alt="Salcobrand"></div>
-                            <div class="partner-item"><img src="./assets/ECO.jpg" alt="ECO"></div>
+                            <div class="partner-item"><img src="./assets/Clinica.jpg" alt="Clínica" loading="lazy">
+                            </div>
+                            <div class="partner-item"><img src="./assets/Ahumada.jpg" alt="Ahumada" loading="lazy">
+                            </div>
+                            <div class="partner-item"><img src="./assets/salcobrand.jpg" alt="Salcobrand"
+                                    loading="lazy"></div>
+                            <div class="partner-item"><img src="./assets/ECO.jpg" alt="ECO" loading="lazy"></div>
                             <div class="partner-item"><img src="./assets/Clinica-universidad.jpg"
-                                    alt="Clínica Universidad">
+                                    alt="Clínica Universidad" loading="lazy">
                             </div>
-                            <div class="partner-item"><img src="./assets/cruzverde.png" alt="cruzverde"></div>
+                            <div class="partner-item"><img src="./assets/cruzverde.png" alt="cruzverde" loading="lazy">
+                            </div>
                         </div>
                     </div>
                 </div>

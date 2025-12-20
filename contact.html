@@ -6,7 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./styles/contact.css">
     <link rel="icon" type="image/png" href="./assets/favicon.png" id="favicon">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="preload" as="image" href="./assets/support-min.png">
     <title>Contact | Divine Healthcare</title>
     <style>
         /* Minimal, form-specific helper styles for footer form */
@@ -50,7 +52,7 @@
         <nav class="navbar">
             <div class="nav-container">
                 <a href="index.html" class="brand-logo">
-                    <img src="./assets/logo.png" alt="Divine Healthcare Logo">
+                    <img src="./assets/logo.png" alt="Divine Healthcare Logo" fetchpriority="high">
                 </a>
                 <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
                     <span class="line"></span>
@@ -86,7 +88,8 @@
                         nuestros convenientes métodos de contacto a continuación</p>
                 </div>
                 <div class="hero-image">
-                    <img src="./assets/support-min.png" alt="Customer support illustration" class="hero-img">
+                    <img src="./assets/support-min.png" alt="Customer support illustration" class="hero-img"
+                        fetchpriority="high">
                 </div>
             </div>
         </section>
@@ -437,7 +440,7 @@
                 <!-- Location 1 -->
                 <div class="location-card">
                     <div class="location-map">
-                        <iframe
+                        <iframe loading="lazy"
                             src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d212998.345065768!2d-70.66926545!3d-33.4691199!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sus!4v1716160000000!5m2!1sen!2sus"
                             width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
                             referrerpolicy="no-referrer-when-downgrade">
@@ -469,7 +472,7 @@
         <div class="footer-container">
             <div class="footer-main">
                 <div class="footer-brand">
-                    <img src="./assets/logo2.png" alt="Divine Healthcare Logo" class="footer-logo">
+                    <img src="./assets/logo2.png" alt="Divine Healthcare Logo" class="footer-logo" loading="lazy">
                     <p class="footer-description" data-i18n="footer.description">
                         Nuestra Visión es que nuestros productos posean certificación emitida por
                         las más altas agencias reguladoras manteniendo precios asequibles para las

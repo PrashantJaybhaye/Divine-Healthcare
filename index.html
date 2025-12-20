@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./styles/style.css">
     <link rel="icon" type="image/png" href="./assets/favicon.png" id="favicon">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
     <title>Divine Healthcare</title>
     <style>
@@ -79,7 +80,7 @@
         <nav class="navbar">
             <div class="nav-container">
                 <a href="index.html" class="brand-logo">
-                    <img src="./assets/logo.png" alt="Divine Healthcare Logo">
+                    <img src="./assets/logo.png" alt="Divine Healthcare Logo" fetchpriority="high">
                 </a>
                 <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
                     <span class="line"></span>
@@ -107,7 +108,7 @@
         <!-- Hero Section -->
         <section class="hero">
             <div class="hero-background">
-                <img src="./assets/homeimage.jpeg" alt="Divine Healthcare Background">
+                <img src="./assets/homeimage.jpeg" alt="Divine Healthcare Background" fetchpriority="high">
             </div>
             <div class="hero-overlay"></div>
             <div class="hero-content container">
@@ -127,7 +128,7 @@
         <section class="video-section">
             <div class="video-container">
                 <div class="video-wrapper">
-                    <video autoplay loop muted playsinline>
+                    <video autoplay loop muted playsinline poster="./assets/homeimage.jpeg">
                         <source src="./assets/infra.mp4" type="video/mp4">
                         <!-- Add additional source formats if needed -->
                         <span data-i18n="home.video.fallback">Su navegador no soporta la etiqueta de video.</span>
@@ -182,7 +183,7 @@
         <div class="footer-container">
             <div class="footer-main">
                 <div class="footer-brand">
-                    <img src="./assets/logo2.png" alt="Divine Healthcare Logo" class="footer-logo">
+                    <img src="./assets/logo2.png" alt="Divine Healthcare Logo" class="footer-logo" loading="lazy">
                     <p class="footer-description" data-i18n="footer.description">
                         Nuestra Visión es que nuestros productos posean certificación emitida
                         por las más altas agencias reguladoras manteniendo precios asequibles
@@ -465,7 +466,7 @@
                     "¿En qué horarios estás en línea/activo?": "Estamos disponibles de lunes a viernes de 9:30 a 17:30 horas, puede contactarnos en cualquier momento a través de nuestro correo electrónico de soporte a contacto@divine.cl.",
                     "¿Dónde están sus ubicaciones?": "Hemos establecido ubicaciones en India, Chile con planes para una mayor expansión global. Av. Pedro de Valdivia 273, Oficina 1304-1305, Providencia, Santiago.",
                     "¿Qué servicios estás planeando a continuación?": "Somos una empresa farmacéutica ubicada en Santiago y bodega cercana al Aeropuerto Internacional de Chile, con un equipo de profesionales con amplia experiencia en la industria. Hoy cubrimos las líneas de productos para Bio Similares, Medicamento Huérfano, Sistema Nervioso Central, Oncología, Cardiología, Antiinfecciosos y Medicina Gástrica.",
-                    "¿En qué estás especializado?": "Nuestros productos terminados son fabricados por instalaciones de fabricación aprobadas por WHO GMP, EU GMP, USFDA y PIC; estas instalaciones son una de las instalaciones farmacéuticas más grandes de la India en su segmento particular. Los productos fabricados y suministrados para Chile son los mismos productos de alta calidad que se suministran en 170 países y más, esto asegura calidad y experiencia en el suministro continuo de medicamentos de alto estándar.",
+                    "¿En qué estás especializado?": "Nuestros productos terminados son fabricados por instalaciones de fabricación aprobadas por WHO GMP, EU GMP, USFDA y PIC; estas instalaciones son una de las instalaciones farmacéuticas más grandes de la India en su segmento particular. Los productos fabricados y suministrados para Chile son los mismos productos de alta calidad que se suministran en 170 países and more, esto asegura calidad y experiencia en el suministro continuo de medicamentos de alto estándar.",
                     "¿Cuál es su número de contacto y correo electrónico de soporte?": "Puedes comunicarte con nosotros en:\nTeléfono: +56 9 3399 0606\nEmail de soporte: contacto@divine.cl"
                 },
                 en: {
@@ -490,28 +491,12 @@
                 }
             };
 
-            // Map language-agnostic quick question keys to full localized questions
             const questionsByKey = {
-                hours: {
-                    es: '¿En qué horarios estás en línea/activo?',
-                    en: 'What hours are you online/active?'
-                },
-                locations: {
-                    es: '¿Dónde están sus ubicaciones?',
-                    en: 'Where are your locations?'
-                },
-                services: {
-                    es: '¿Qué servicios estás planeando a continuación?',
-                    en: 'What services are you planning next?'
-                },
-                specialization: {
-                    es: '¿En qué estás especializado?',
-                    en: 'What do you specialize in?'
-                },
-                contact: {
-                    es: '¿Cuál es su número de contacto y correo electrónico de soporte?',
-                    en: 'What is your contact number and support email?'
-                }
+                hours: { es: '¿En qué horarios estás en línea/activo?', en: 'What hours are you online/active?' },
+                locations: { es: '¿Dónde están sus ubicaciones?', en: 'Where are your locations?' },
+                services: { es: '¿Qué servicios estás planeando a continuación?', en: 'What services are you planning next?' },
+                specialization: { es: '¿En qué estás especializado?', en: 'What do you specialize in?' },
+                contact: { es: '¿Cuál es su número de contacto y correo electrónico de soporte?', en: 'What is your contact number and support email?' }
             };
 
             setTimeout(() => {
@@ -523,18 +508,14 @@
             }, 3000);
 
             document.querySelectorAll('.language-option').forEach(a => {
-                a.addEventListener('click', () => {
-                    setTimeout(() => { currentLang = getCurrentLang(); }, 0);
-                });
+                a.addEventListener('click', () => { setTimeout(() => { currentLang = getCurrentLang(); }, 0); });
             });
 
             chatbotButton.addEventListener('click', () => {
                 chatbotContainer.classList.add('active');
                 chatbotButton.style.transform = 'scale(0.9)';
                 hideNotificationBadge();
-                setTimeout(() => {
-                    chatInput.focus();
-                }, 300);
+                setTimeout(() => { chatInput.focus(); }, 300);
             });
 
             closeChatbot.addEventListener('click', () => {
@@ -547,17 +528,12 @@
                 if (message) {
                     addUserMessage(message);
                     chatInput.value = '';
-
                     const map = qa[currentLang] || {};
                     const matchingAnswer = map[message];
                     if (matchingAnswer) {
-                        setTimeout(() => {
-                            addBotMessage(matchingAnswer);
-                        }, 800);
+                        setTimeout(() => { addBotMessage(matchingAnswer); }, 800);
                     } else {
-                        setTimeout(() => {
-                            addBotMessage(welcome[currentLang].def);
-                        }, 1000);
+                        setTimeout(() => { addBotMessage(welcome[currentLang].def); }, 1000);
                     }
                 }
             }
@@ -568,29 +544,15 @@
                     const localizedQuestion = key && questionsByKey[key] ? questionsByKey[key][currentLang] : this.textContent.trim();
                     addUserMessage(localizedQuestion);
                     const map = qa[currentLang] || {};
-                    setTimeout(() => {
-                        addBotMessage(map[localizedQuestion] || welcome[currentLang].def);
-                    }, 800);
+                    setTimeout(() => { addBotMessage(map[localizedQuestion] || welcome[currentLang].def); }, 800);
                 });
             });
 
-            chatInput.addEventListener('keypress', (e) => {
-                if (e.key === 'Enter') {
-                    sendMessage();
-                }
-            });
-
+            chatInput.addEventListener('keypress', (e) => { if (e.key === 'Enter') sendMessage(); });
             sendButton.addEventListener('click', sendMessage);
 
-            function showNotificationBadge() {
-                if (!chatbotContainer.classList.contains('active')) {
-                    notificationBadge.style.display = 'block';
-                }
-            }
-
-            function hideNotificationBadge() {
-                notificationBadge.style.display = 'none';
-            }
+            function showNotificationBadge() { if (!chatbotContainer.classList.contains('active')) notificationBadge.style.display = 'block'; }
+            function hideNotificationBadge() { notificationBadge.style.display = 'none'; }
 
             function addBotMessage(text) {
                 const messageDiv = document.createElement('div');
@@ -610,16 +572,13 @@
             }
 
             document.addEventListener('click', function (event) {
-                if (!chatbotContainer.contains(event.target) &&
-                    event.target !== chatbotButton &&
-                    !chatbotButton.contains(event.target)) {
+                if (!chatbotContainer.contains(event.target) && event.target !== chatbotButton && !chatbotButton.contains(event.target)) {
                     chatbotContainer.classList.remove('active');
                     chatbotButton.style.transform = 'scale(1)';
                 }
             });
         });
     </script>
-
     <!-- Chatbot Button -->
     <button class="chatbot-button" id="chatbotButton">
         <i class="fas fa-comment-dots"></i>
